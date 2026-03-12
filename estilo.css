@@ -1,0 +1,42 @@
+body {
+
+   background: #d2d2c1 url('imagens/fundo.png');
+    display: flex;
+   justify-content: center;
+   align-items: center;     
+
+}
+
+#principal {
+   width: 900px;
+   float: center;
+}
+
+#menu{
+   background-color: #C5C5B2;
+   padding: 18px;
+}
+#conteudo{
+
+   background-color: #FFFFFF;
+   padding: 10px;
+  
+}
+ a {
+   color:#4B566A;
+   text-decoration: none;
+   font-weight: bold;
+   padding:5 px ;
+ }
+ .centro{
+   text-align: center;
+ }
+ .img-campanhas{
+   border: 10px solid #b7b6b6;
+   
+ }
+h1{
+   color:#000000;
+   font-size: 1.2em;
+}
+
